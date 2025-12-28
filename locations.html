@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Locations - Darul Shifa Hospital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="top-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="contact-info">
+                    <span>📞 021 111 222 333</span>
+                </div>
+                <div class="header-links">
+                    <a href="#">Emergency Services</a>
+                    <a href="#">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">❤️</div>
+                    <div class="logo-text">
+                        <h1>Darul Shifa</h1>
+                        <p>Imam Khomeini Hospital</p>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="services.html">📦 Services</a></li>
+                    <li><a href="doctors.html">🔍 Find Doctors</a></li>
+                    <li><a href="locations.html" class="active">📍 Our Locations</a></li>
+                    <li><a href="#">❤️ Health Packages</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Locations</h1>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Us <span class="text-red">Today</span></h2>
+                <div class="divider"></div>
+                <p style="color: #6b7280; max-width: 700px; margin: 20px auto 0;">
+                    When you need quality healthcare, you want the best services available at the right time and place. 
+                    At Darul Shifa Imam Khomeini Hospital, we provide that and more. Our dedicated team of caregivers 
+                    is committed to maintaining high patient safety standards while delivering care with kindness.
+                </p>
+            </div>
+
+            <!-- Main Hospital -->
+            <div style="margin-bottom: 48px;">
+                <div class="location-card">
+                    <h3>Darul Shifa Imam Khomeini Hospital - Main Campus</h3>
+                    <div class="location-info">
+                        <div class="location-item">
+                            <span class="location-icon">📍</span>
+                            <span>Block 5, Clifton, Main Khayaban-e-Rahat, Karachi, 75600, Pakistan</span>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">📞</span>
+                            <span>021 111 222 333</span>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">✉️</span>
+                            <span>info@darulshifahospital.com</span>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">🚑</span>
+                            <span>Emergency: 021 111 999 888 (24/7)</span>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">🕐</span>
+                            <span>OPD Hours: Monday - Saturday, 9:00 AM - 5:00 PM</span>
+                        </div>
+                    </div>
+                    <button class="btn-direction" onclick="getDirections('Block 5, Clifton, Karachi, Pakistan')">
+                        Get Directions
+                    </button>
+                </div>
+            </div>
+
+            <!-- Medical Centers & Labs -->
+            <div class="section-title" style="margin-top: 64px;">
+                <h2>Medical Centers & <span class="text-red">Laboratory Locations</span></h2>
+                <div class="divider"></div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 24px; margin-top: 40px;">
+                <!-- Medical Center 1 -->
+                <div style="background-color: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                    <div style="width: 60px; height: 60px; background-color: #fef2f2; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <span style="font-size: 32px;">🏥</span>
+                    </div>
+                    <h3 style="color: #1f2937; font-size: 20px; margin-bottom: 16px;">DHA Medical Center</h3>
+                    <div style="color: #6b7280; font-size: 14px; line-height: 1.8;">
+                        <p style="margin-bottom: 8px;"><strong>Address:</strong> Phase 2, DHA, Karachi</p>
+                        <p style="margin-bottom: 8px;"><strong>Phone:</strong> 021 111 333 444</p>
+                        <p style="margin-bottom: 8px;"><strong>Services:</strong> OPD, Lab, Pharmacy</p>
+                        <p><strong>Hours:</strong> Mon-Sat, 8 AM - 8 PM</p>
+                    </div>
+                    <button class="btn-book" style="margin-top: 16px;" onclick="getDirections('DHA Phase 2, Karachi')">
+                        Get Directions
+                    </button>
+                </div>
+
+                <!-- Medical Center 2 -->
+                <div style="background-color: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                    <div style="width: 60px; height: 60px; background-color: #fef2f2; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <span style="font-size: 32px;">🏥</span>
+                    </div>
+                    <h3 style="color: #1f2937; font-size: 20px; margin-bottom: 16px;">Gulshan Medical Center</h3>
+                    <div style="color: #6b7280; font-size: 14px; line-height: 1.8;">
+                        <p style="margin-bottom: 8px;"><strong>Address:</strong> Block 13, Gulshan-e-Iqbal, Karachi</p>
+                        <p style="margin-bottom: 8px;"><strong>Phone:</strong> 021 111 555 666</p>
+                        <p style="margin-bottom: 8px;"><strong>Services:</strong> OPD, Lab, Pharmacy</p>
+                        <p><strong>Hours:</strong> Mon-Sat, 8 AM - 8 PM</p>
+                    </div>
+                    <button class="btn-book" style="margin-top: 16px;" onclick="getDirections('Gulshan-e-Iqbal Block 13, Karachi')">
+                        Get Directions
+                    </button>
+                </div>
+
+                <!-- Laboratory 1 -->
+                <div style="background-color: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                    <div style="width: 60px; height: 60px; background-color: #fef2f2; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <span style="font-size: 32px;">🔬</span>
+                    </div>
+                    <h3 style="color: #1f2937; font-size: 20px; margin-bottom: 16px;">Saddar Lab Collection Point</h3>
+                    <div style="color: #6b7280; font-size: 14px; line-height: 1.8;">
+                        <p style="margin-bottom: 8px;"><strong>Address:</strong> Saddar, Karachi</p>
+                        <p style="margin-bottom: 8px;"><strong>Phone:</strong> 021 111 777 888</p>
+                        <p style="margin-bottom: 8px;"><strong>Services:</strong> Lab Tests, Sample Collection</p>
+                        <p><strong>Hours:</strong> Mon-Sun, 7 AM - 9 PM</p>
+                    </div>
+                    <button class="btn-book" style="margin-top: 16px;" onclick="getDirections('Saddar, Karachi')">
+                        Get Directions
+                    </button>
+                </div>
+
+                <!-- Laboratory 2 -->
+                <div style="background-color: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                    <div style="width: 60px; height: 60px; background-color: #fef2f2; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <span style="font-size: 32px;">🔬</span>
+                    </div>
+                    <h3 style="color: #1f2937; font-size: 20px; margin-bottom: 16px;">North Nazimabad Lab</h3>
+                    <div style="color: #6b7280; font-size: 14px; line-height: 1.8;">
+                        <p style="margin-bottom: 8px;"><strong>Address:</strong> Block L, North Nazimabad, Karachi</p>
+                        <p style="margin-bottom: 8px;"><strong>Phone:</strong> 021 111 888 999</p>
+                        <p style="margin-bottom: 8px;"><strong>Services:</strong> Lab Tests, Sample Collection</p>
+                        <p><strong>Hours:</strong> Mon-Sun, 7 AM - 9 PM</p>
+                    </div>
+                    <button class="btn-book" style="margin-top: 16px;" onclick="getDirections('North Nazimabad Block L, Karachi')">
+                        Get Directions
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hospital Information -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2>Hospital <span class="text-red">Information</span></h2>
+                <div class="divider"></div>
+                <p>
+                    Our hospital in Karachi serves as the anchor of our multiple centers across the city. 
+                    Our reputation as a national and international cardiac healthcare destination reflects our commitment 
+                    to providing medical care to those who need it most, guided by our values of trust and care.
+                </p>
+                <p style="margin-top: 16px;">
+                    To ensure our continuum of care, we have strategically located our centers across Karachi so patients 
+                    can avoid the hassle of traveling far to receive treatment. Each center is equipped with state-of-the-art 
+                    technology and staffed by leading medical specialists for heart, stroke, electrophysiology, and surgery.
+                </p>
+                <div style="margin-top: 32px;">
+                    <h3 style="color: #1f2937; font-size: 22px; margin-bottom: 12px;">Medical Center Timings</h3>
+                    <p style="color: #6b7280;">
+                        OPD Hours: Monday to Saturday, 9:00 AM - 5:00 PM<br>
+                        Lab Collection: Monday to Sunday, 7:00 AM - 9:00 PM<br>
+                        Emergency Services: 24/7, All Days
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Patient Care</h3>
+                    <ul>
+                        <li><a href="#">Book Appointment</a></li>
+                        <li><a href="#">Health Packages</a></li>
+                        <li><a href="#">Lab Reports</a></li>
+                        <li><a href="#">Medical Records</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Phone: 021 111 222 333</li>
+                        <li>Email: info@darulshifa.com</li>
+                        <li>Emergency: 021 111 999 888</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>WE CARE, WE CAN</h3>
+                    <p>Providing compassionate healthcare with excellence and dedication.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Darul Shifa Imam Khomeini Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

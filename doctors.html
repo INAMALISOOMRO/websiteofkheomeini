@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Doctors - Darul Shifa Hospital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="top-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="contact-info">
+                    <span>📞 021 111 222 333</span>
+                </div>
+                <div class="header-links">
+                    <a href="#">Emergency Services</a>
+                    <a href="#">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">❤️</div>
+                    <div class="logo-text">
+                        <h1>Darul Shifa</h1>
+                        <p>Imam Khomeini Hospital</p>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="services.html">📦 Services</a></li>
+                    <li><a href="doctors.html" class="active">🔍 Find Doctors</a></li>
+                    <li><a href="locations.html">📍 Our Locations</a></li>
+                    <li><a href="#">❤️ Health Packages</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Find Our Doctors</h1>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Expert <span class="text-red">Medical Team</span></h2>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input 
+                    type="text" 
+                    id="doctorSearch" 
+                    placeholder="Search by name or specialty..."
+                    onkeyup="searchDoctors()"
+                >
+            </div>
+
+            <!-- Doctors Grid -->
+            <div class="doctors-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. Ahmed Hassan</h3>
+                    <p class="doctor-specialty">Consultant Cardiologist</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, FRCP</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Specializes in interventional cardiology and heart disease management with over 15 years of experience.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Ahmed Hassan')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👩‍⚕️</div>
+                    <h3>Dr. Fatima Khan</h3>
+                    <p class="doctor-specialty">Consultant Neurologist</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, PhD</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Expert in stroke management, epilepsy, and neurodegenerative disorders with international training.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Fatima Khan')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. Ali Raza</h3>
+                    <p class="doctor-specialty">Orthopedic Surgeon</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, FICS</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Specialized in joint replacement, sports injuries, and minimally invasive orthopedic procedures.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Ali Raza')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 4 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👩‍⚕️</div>
+                    <h3>Dr. Sarah Malik</h3>
+                    <p class="doctor-specialty">Pediatric Specialist</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, DCH</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Dedicated to child healthcare with expertise in neonatal care and childhood diseases.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Sarah Malik')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 5 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. Imran Siddiqui</h3>
+                    <p class="doctor-specialty">Interventional Cardiologist</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, FSCAI</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Expert in cardiac catheterization, angioplasty, and complex coronary interventions.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Imran Siddiqui')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 6 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👩‍⚕️</div>
+                    <h3>Dr. Ayesha Iqbal</h3>
+                    <p class="doctor-specialty">Radiologist</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, FRCR</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Specialized in diagnostic imaging including CT, MRI, and interventional radiology procedures.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Ayesha Iqbal')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 7 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. Hassan Zaidi</h3>
+                    <p class="doctor-specialty">Cardiothoracic Surgeon</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, FRCS</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Performs complex cardiac and thoracic surgeries including bypass and valve replacement.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Hassan Zaidi')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 8 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👩‍⚕️</div>
+                    <h3>Dr. Zainab Ahmed</h3>
+                    <p class="doctor-specialty">Electrophysiologist</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, FHRS</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Expert in diagnosing and treating heart rhythm disorders with advanced EP procedures.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Zainab Ahmed')">Book Appointment</button>
+                </div>
+
+                <!-- Doctor 9 -->
+                <div class="doctor-card">
+                    <div class="doctor-image">👨‍⚕️</div>
+                    <h3>Dr. Kamran Ashraf</h3>
+                    <p class="doctor-specialty">General Physician</p>
+                    <p class="doctor-qualifications">MBBS, FCPS, MRCP</p>
+                    <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px;">
+                        Provides comprehensive primary care and manages chronic medical conditions.
+                    </p>
+                    <button class="btn-book" onclick="bookAppointment('Dr. Kamran Ashraf')">Book Appointment</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2>Can't Find What You're <span class="text-red">Looking For?</span></h2>
+                <div class="divider"></div>
+                <p>
+                    Contact our patient services team to help you find the right specialist for your needs. 
+                    We're here to help you get the best medical care possible.
+                </p>
+                <button class="btn-direction" style="margin-top: 24px;">Contact Patient Services</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Patient Care</h3>
+                    <ul>
+                        <li><a href="#">Book Appointment</a></li>
+                        <li><a href="#">Health Packages</a></li>
+                        <li><a href="#">Lab Reports</a></li>
+                        <li><a href="#">Medical Records</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Phone: 021 111 222 333</li>
+                        <li>Email: info@darulshifa.com</li>
+                        <li>Emergency: 021 111 999 888</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>WE CARE, WE CAN</h3>
+                    <p>Providing compassionate healthcare with excellence and dedication.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Darul Shifa Imam Khomeini Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
